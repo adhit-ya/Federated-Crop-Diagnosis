@@ -149,7 +149,6 @@ Rewards can then be used as **ensemble weights** and/or for **post‑hoc analysi
 ├── BITS_Internship_Code_EMNIST.ipynb
 └── Adhitya_BITS_Internship_Graphs.ipynb
 ├── README.md
-└── LICENSE
 ```
 
 ---
@@ -171,12 +170,6 @@ Rewards can then be used as **ensemble weights** and/or for **post‑hoc analysi
 
 ---
 
-## 📝 License
-
-Add an OSI‑approved license (e.g., MIT) that matches your distribution needs.
-
----
-
 ## 🙌 Acknowledgments
 
-Developed as part of a BITS internship project exploring **incentive‑aligned federated learning** on digit/letter datasets.
+Developed as part of a BITS internship project exploring **incentive‑aligned federated learning**.
